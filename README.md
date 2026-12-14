@@ -1,4 +1,11 @@
 # web-http-lab
 Notes API
 
-uvicorn main:app --reload
+# SERVER
+- for booting up a server: uvicorn main:app --reload
+
+# METHODS
+- GET /health
+- GET /hello
+- GET /notes
+- POST /notes
